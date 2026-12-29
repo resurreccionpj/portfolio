@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hulog | Paolo Resurreccion</title>
+  <meta name="description" content="A phone-first tracker for installment loans, credit card bills and daily money, on Cloudflare Workers.">
+  <meta name="theme-color" content="#f1eee6">
+  <meta property="og:title" content="Hulog | Paolo Resurreccion">
+  <meta property="og:description" content="A phone-first tracker for installment loans, credit card bills and daily money, on Cloudflare Workers.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="card bar">
+    <a class="logo" href="/" aria-label="Paolo Resurreccion, home">
+      <span class="logo-key" aria-hidden="true">P</span>
+      <span>Paolo Resurreccion</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#lab">Lab</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="card d-hero" aria-labelledby="t">
+      <p class="crumb"><a href="/">Home</a> / <a href="/#projects">Projects</a> / Hulog</p>
+      <p class="chips">
+        <span class="chip">Private repository</span>
+      </p>
+      <h1 id="t">Hulog</h1>
+      <p class="lead">I lend cash and items paid back monthly, and tracking that in a spreadsheet was slow on a phone. Hulog is the app I built instead. It grew to cover my card bills and daily money.</p>
+      <dl class="facts">
+        <div><dt>My role</dt><dd>Design, build and run it</dd></div>
+        <div><dt>Built with</dt><dd>JavaScript, Cloudflare Workers, D1</dd></div>
+        <div><dt>Sign in</dt><dd>Cloudflare Access, one user</dd></div>
+        <div><dt>Code</dt><dd>Private, so no link</dd></div>
+      </dl>
+    </section>
+
+    <section class="dsec shots" aria-labelledby="see-h">
+      <h2 id="see-h">What it looks like</h2>
+      <p>Every name and number in these screenshots is made up.</p>
+      <div class="phones">
+      <figure class="shot">
+        <img src="/assets/shots/hulog-home.jpg" width="780" height="1688" loading="lazy" alt="The overview screen: money left to collect this month, a to-do list and the people who still owe.">
+        <figcaption><b>Overview.</b> What needs doing today and who still owes.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/assets/shots/hulog-transactions.jpg" width="780" height="1688" loading="lazy" alt="A list of income and expenses grouped by day.">
+        <figcaption><b>Transactions.</b> Every entry by day, with category and account.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/assets/shots/hulog-stats.jpg" width="780" height="1688" loading="lazy" alt="A pie chart of the month's spending by category.">
+        <figcaption><b>Stats.</b> Where the month's money went.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/assets/shots/hulog-accounts.jpg" width="780" height="1688" loading="lazy" alt="Accounts grouped into cash, savings and investments with their balances.">
+        <figcaption><b>Accounts.</b> Balances grouped by kind.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="dsec" aria-labelledby="feat-h">
+      <h2 id="feat-h">What it does</h2>
+      <div class="feat-grid">
+        <div class="feat"><h3>Installments</h3><p>Loans by person and month, with partial progress, late items and a shareable image of dues.</p></div>
+        <div class="feat"><h3>Card bills</h3><p>Charges by statement month, splits with other people and card installments linked to loans.</p></div>
+        <div class="feat"><h3>Money</h3><p>Accounts, transactions, stats, repeating entries and other currencies.</p></div>
+        <div class="feat"><h3>Safe to rely on</h3><p>A daily backup, an Excel export and automated tests that run on made-up data.</p></div>
+      </div>
+    </section>
+
+    <section class="dsec" aria-labelledby="next-h">
+      <h2 id="next-h">More to see</h2>
+      <p class="next">
+        <a class="key key-white" href="/projects/frostbite.html">Frostbite financial tracker</a>
+        <a class="key key-white" href="/projects/openclaw-local.html">OpenClaw Local</a>
+        <a class="key key-white" href="/#contact">Get in touch</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mono">&copy; 2026 Paolo Resurreccion.</p>
+  </footer>
+</body>
+</html>
